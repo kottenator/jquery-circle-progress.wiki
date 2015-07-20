@@ -1,4 +1,6 @@
-Here is my little collection of custom layouts for `jquery-circle-progress`. I don't want to include them into "core" functionality but I also don't want them to be lost in issues. So here they are.
+Here is my little collection of custom layouts for `jquery-circle-progress`. I don't want to include them into "core" functionality but I also don't want them to be lost in issues.
+
+All of them are quickly made snippets. I didn't write tests for them so use it on your own risk. However you may leave a comment in corresponding discussion if something is wrong.
 
 Arc layout
 ----------
@@ -31,7 +33,3 @@ Flexible size, numbers inside
 Triangle layout
 ---------------
 [demo](http://output.jsbin.com/vatuza/1/). There is no discussion because I've created it for myself :)
-
-Note
-----
-All of that are quickly made snippets. I didn't write tests for them so use it on your own risk. However you may leave a comment in corresponding discussion if something is wrong.
