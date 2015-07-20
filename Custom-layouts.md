@@ -10,7 +10,7 @@ Thin "empty" circle
 -------------------
 ![](http://i.imgur.com/niOvkzO.png)
 
-[demo](http://jsbin.com/jeranu/5), [discussion](https://github.com/kottenator/jquery-circle-progress/issues/24)
+[demo](http://jsbin.com/jeranu/6), [discussion](https://github.com/kottenator/jquery-circle-progress/issues/24)
 
 Stacked circles
 ---------------
