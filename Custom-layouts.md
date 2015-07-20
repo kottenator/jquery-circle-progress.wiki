@@ -2,13 +2,15 @@ Here is my little collection of custom layouts for `jquery-circle-progress`. I d
 
 Arc layout
 ----------
-![](http://i.imgur.com/miYvKce.png) <br>
+![](http://i.imgur.com/fMDa4mi.png)
+
 [demo](http://jsbin.com/gijeba/8), [discussion](https://github.com/kottenator/jquery-circle-progress/issues/27)
 
 Thin "empty" circle
 -------------------
+![](http://i.imgur.com/niOvkzO.png)
 
-[demo](http://output.jsbin.com/jeranu/1/), [discussion](https://github.com/kottenator/jquery-circle-progress/issues/24)
+[demo](http://jsbin.com/jeranu/5), [discussion](https://github.com/kottenator/jquery-circle-progress/issues/24)
 
 Stacked circles
 ---------------
