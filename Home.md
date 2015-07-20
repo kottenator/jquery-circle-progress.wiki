@@ -1,6 +1,6 @@
 Welcome, dear stranger!
 
-This is a small jQuery plug-in (but I call it _library_) named `jquery-circle-progress` that will help you draw animated circles for different purposes. It looks like this:
+This is a small jQuery plugin (but I call it _library_) named `jquery-circle-progress` that will help you draw animated circles for different purposes. It looks like this:
 
 ![image](http://i.imgur.com/zV5VUQG.png)
 
