@@ -1,0 +1,35 @@
+Here is my little collection of custom layouts for `jquery-circle-progress`. I don't want to include them into "core" functionality but I also don't want them to be lost in issues. So here they are.
+
+Arc layout
+----------
+![](http://i.imgur.com/miYvKce.png) <br>
+[demo](http://jsbin.com/gijeba/8), [discussion](https://github.com/kottenator/jquery-circle-progress/issues/27)
+
+Thin "empty" circle
+-------------------
+
+[demo](http://output.jsbin.com/jeranu/1/), [discussion](https://github.com/kottenator/jquery-circle-progress/issues/24)
+
+Stacked circles
+---------------
+[demo](http://output.jsbin.com/zepabe/2/), [discussion](https://github.com/kottenator/jquery-circle-progress/issues/22)
+
+"Dot" at the start
+------------------
+[demo](http://output.jsbin.com/bivowi/3), [discussion](https://github.com/kottenator/jquery-circle-progress/issues/21)
+
+Progress bar around an image
+----------------------------
+[demo](http://output.jsbin.com/pofobe/2/), [discussion](https://github.com/kottenator/jquery-circle-progress/issues/18)
+
+Flexible size, numbers inside
+-----------------------------
+[demo](http://output.jsbin.com/gabeli/5), [discussion](https://github.com/kottenator/jquery-circle-progress/issues/39)
+
+Triangle layout
+---------------
+[demo](http://output.jsbin.com/vatuza/1/). There is no discussion because I've created it for myself :)
+
+Note
+----
+All of that are quickly made snippets. I didn't write tests for them so use it on your own risk. However you may leave a comment in corresponding discussion if something is wrong.
