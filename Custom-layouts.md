@@ -38,4 +38,6 @@ Flexible size, numbers inside
 
 Triangle layout
 ---------------
-[demo](http://output.jsbin.com/vatuza/1/). There is no discussion because I've created it for myself :)
+![](http://i.imgur.com/rKdA5qr.png)
+
+[demo](http://output.jsbin.com/vatuza/4). There is no discussion because I've created it for myself :)
