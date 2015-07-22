@@ -22,7 +22,9 @@ Stacked circles
 
 "Dot" at the start
 ------------------
-[demo](http://output.jsbin.com/bivowi/3), [discussion](https://github.com/kottenator/jquery-circle-progress/issues/21)
+![](http://i.imgur.com/W1gHL6l.png)
+
+[demo](http://output.jsbin.com/bivowi/6), [discussion](https://github.com/kottenator/jquery-circle-progress/issues/21)
 
 Progress bar around an image
 ----------------------------
