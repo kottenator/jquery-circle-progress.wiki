@@ -34,7 +34,9 @@ Progress bar around an image
 
 Flexible size, numbers inside
 -----------------------------
-[demo](http://output.jsbin.com/gabeli/5), [discussion](https://github.com/kottenator/jquery-circle-progress/issues/39)
+![](http://i.imgur.com/lhaZY89.png)
+
+[demo](http://output.jsbin.com/gabeli/7), [discussion](https://github.com/kottenator/jquery-circle-progress/issues/39)
 
 Triangle layout
 ---------------
