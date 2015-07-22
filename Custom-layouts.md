@@ -28,7 +28,9 @@ Stacked circles
 
 Progress bar around an image
 ----------------------------
-[demo](http://output.jsbin.com/pofobe/2/), [discussion](https://github.com/kottenator/jquery-circle-progress/issues/18)
+![](http://i.imgur.com/C6K2yDZ.png)
+
+[demo](http://output.jsbin.com/pofobe/3), [discussion](https://github.com/kottenator/jquery-circle-progress/issues/18)
 
 Flexible size, numbers inside
 -----------------------------
