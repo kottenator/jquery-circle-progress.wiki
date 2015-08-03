@@ -8,6 +8,13 @@ Arc layout
 
 [demo](http://jsbin.com/gijeba/8), [discussion](https://github.com/kottenator/jquery-circle-progress/issues/27)
 
+Arc with "dashes"
+-----------------
+![](http://i.imgur.com/59jqzaw.png)
+
+[demo](http://jsbin.com/haxevo/1), [discussion](https://github.com/kottenator/jquery-circle-progress/issues/43)
+
+
 Thin "empty" circle
 -------------------
 ![](http://i.imgur.com/niOvkzO.png)
