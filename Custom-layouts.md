@@ -25,7 +25,7 @@ Stacked circles
 ---------------
 ![](http://i.imgur.com/j10BxKY.png)
 
-[demo](http://output.jsbin.com/zepabe/3), [discussion](https://github.com/kottenator/jquery-circle-progress/issues/22)
+[demo](http://output.jsbin.com/zepabe/4), [discussion](https://github.com/kottenator/jquery-circle-progress/issues/22)
 
 "Dot" at the start
 ------------------
