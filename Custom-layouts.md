@@ -6,7 +6,7 @@ Arc layout
 ----------
 ![](http://i.imgur.com/fMDa4mi.png)
 
-[demo](http://jsbin.com/gijeba/8), [discussion](https://github.com/kottenator/jquery-circle-progress/issues/27)
+[demo](http://jsbin.com/gijeba/10), [discussion](https://github.com/kottenator/jquery-circle-progress/issues/27)
 
 Arc with "dashes"
 -----------------
