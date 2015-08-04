@@ -37,7 +37,7 @@ Progress bar around an image
 ----------------------------
 ![](http://i.imgur.com/C6K2yDZ.png)
 
-[demo](http://output.jsbin.com/pofobe/3), [discussion](https://github.com/kottenator/jquery-circle-progress/issues/18)
+[demo](http://output.jsbin.com/pofobe/9), [discussion](https://github.com/kottenator/jquery-circle-progress/issues/18)
 
 Flexible size, numbers inside
 -----------------------------
