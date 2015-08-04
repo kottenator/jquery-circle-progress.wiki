@@ -12,7 +12,7 @@ Arc with "dashes"
 -----------------
 ![](http://i.imgur.com/59jqzaw.png)
 
-[demo](http://jsbin.com/haxevo/3), [discussion](https://github.com/kottenator/jquery-circle-progress/issues/43)
+[demo](http://jsbin.com/haxevo/4), [discussion](https://github.com/kottenator/jquery-circle-progress/issues/43)
 
 
 Thin "empty" circle
