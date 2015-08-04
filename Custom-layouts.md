@@ -43,10 +43,10 @@ Flexible size, numbers inside
 -----------------------------
 ![](http://i.imgur.com/lhaZY89.png)
 
-[demo](http://output.jsbin.com/gabeli/5), [discussion](https://github.com/kottenator/jquery-circle-progress/issues/39)
+[demo](http://output.jsbin.com/gabeli/8), [discussion](https://github.com/kottenator/jquery-circle-progress/issues/39)
 
 Triangle layout
 ---------------
 ![](http://i.imgur.com/rKdA5qr.png)
 
-[demo](http://output.jsbin.com/vatuza/4). There is no discussion because I've created it for myself :)
+[demo](http://output.jsbin.com/vatuza/5). There is no discussion because I've created it for myself :)
