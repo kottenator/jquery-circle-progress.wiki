@@ -4,7 +4,7 @@ All of them are quickly made snippets. I didn't write tests for them so use it o
 
 Arc layout
 ----------
-![](http://i.imgur.com/fMDa4mi.png)
+[![](http://i.imgur.com/fMDa4mi.png)](http://jsbin.com/gijeba/10)
 
 [demo](http://jsbin.com/gijeba/10), [discussion](https://github.com/kottenator/jquery-circle-progress/issues/27)
 
